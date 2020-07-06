@@ -14,9 +14,13 @@ You can do this from [Here](https://www.overleaf.com), something like this shoul
 
 ## Step 3: Upload Project
 from `New Project` choose `Upload Project`
-
-<img src="https://drive.google.com/uc?export=view&id=19bpvpb4nrXNKO0FXZpiNQSI3HzdUv7H7" title="Click for the larger version." />
-
-<img src="https://drive.google.com/uc?export=view&id=1WN_N3WJPJy7EFnQnVHWfl2USB1FpBp8X" title="Click for the larger version." />
+<div class="row">
+  <div class="column">
+    <img src="https://drive.google.com/uc?export=view&id=19bpvpb4nrXNKO0FXZpiNQSI3HzdUv7H7" alt="Snow" style="width:100%">
+  </div>
+  <div class="column">
+    <img src="https://drive.google.com/uc?export=view&id=1WN_N3WJPJy7EFnQnVHWfl2USB1FpBp8X" alt="Forest" style="width:100%">
+  </div>
+</div>
 
 ## And Violla you are **Done** :partying_face:
