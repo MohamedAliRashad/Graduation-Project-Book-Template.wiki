@@ -8,3 +8,4 @@ Questions:
 * [How to add chapters to the book ?](https://github.com/MohamedAliRashad/Graduation-Project-Book-Template/wiki/How-to-add-chapters-to-the-book-%3F)
 * [How to change the order of pages ?](https://github.com/MohamedAliRashad/Graduation-Project-Book-Template/wiki/How-to-change-the-order-of-pages-%3F)
 * [How to cite and use References ?](https://github.com/MohamedAliRashad/Graduation-Project-Book-Template/wiki/How-to-cite-and-use-References-%3F)
+* [How to use GitHub Actions to build Latex documents ?](https://github.com/MohamedAliRashad/Graduation-Project-Book-Template/wiki/How-to-use-GitHub-Actions-to-build-Latex-documents-%3F)
